@@ -1,8 +1,10 @@
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
   poweredByHeader: false,
 };
+
+initOpenNextCloudflareForDev();
 
 export default nextConfig;
